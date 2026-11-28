@@ -443,3 +443,30 @@ compile_commands.json
 *.qmlc
 *.jsc
 /qmlcache/
+
+# SQLite databases and personal usage data
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Local CMake configuration
+CMakeUserPresets.json
+
+# Compiled binaries
+*.exe
+*.dll
+*.lib
+*.exp
+
+# Qt generated files
+*.pro.user
+moc_*.cpp
+qrc_*.cpp
+mocs_compilation.cpp
